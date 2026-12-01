@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Módulo 3.2 — Conversêo: objeções e próximos passos | Fundamentos de Vender IA</title>
@@ -60,7 +61,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -79,10 +80,10 @@
     .dark body { background-color: #111827; }
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #FACC15; padding: .5rem 1rem; border-radius: .5rem; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #6C67BD; padding: .5rem 1rem; border-radius: .5rem; }
     .skip:focus { left: .5rem; top: .5rem; }
     [id] { scroll-margin-top: 88px; }
-    :focus-visible { outline: 3px solid var(--accent-2, #38bdf8); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--accent-2, #697B93); outline-offset: 2px; }
 
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
@@ -113,13 +114,13 @@
     html:not(.dark) .text-red-400 { color: #b91c1c; }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
     .dark .border-dark-600 { border-color: #374151; }
@@ -134,7 +135,7 @@
     }
   </style>
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#FACC15;color:#0c0c10;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/ style="color:#0c0c10;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#6C67BD;color:#0a0a14;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-fundamentos/ style="color:#0a0a14;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
 
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
@@ -237,7 +238,7 @@
           </div>
           <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
             <svg viewBox="0 0 1000 250" class="w-full h-auto" role="img" aria-label="Fluxo de decisêo: ao receber uma objeçêo de preço, pergunte se o problema foi medido em dinheiro; se nêo foi, o erro é de dimensionamento e a correçêo é medir; se foi medido, o erro é de confiança e a correçêo é entregar algo pequeno primeiro">
-              <defs><linearGradient id="m32a-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="m32a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="m32a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#a855f7" opacity="0.12"/></pattern><marker id="m32a-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"/></marker><marker id="m32a-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker></defs>
+              <defs><linearGradient id="m32a-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="m32a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="m32a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#a855f7" opacity="0.12"/></pattern><marker id="m32a-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"/></marker><marker id="m32a-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker></defs>
               <rect x="0" y="0" width="1000" height="250" fill="url(#m32a-grid)"/>
               <g filter="url(#m32a-glow)"><rect x="30" y="95" width="210" height="66" rx="14" fill="#1a1230" stroke="url(#m32a-grad)" stroke-width="2"/></g>
               <text x="135" y="122" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="17">"Está caro"</text>
@@ -246,11 +247,11 @@
               <rect x="332" y="88" width="240" height="80" rx="14" fill="#1a1230" stroke="#c084fc" stroke-width="2"/>
               <text x="452" y="118" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="13.5">Você mediu o problema</text>
               <text x="452" y="140" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="13.5">em dinheiro antes?</text>
-              <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.5"><path d="M572,110 C650,110 660,62 740,62" marker-end="url(#m32a-ahc)"/><path d="M572,146 C650,146 660,194 740,194" marker-end="url(#m32a-ahc)"/></g>
+              <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.5"><path d="M572,110 C650,110 660,62 740,62" marker-end="url(#m32a-ahc)"/><path d="M572,146 C650,146 660,194 740,194" marker-end="url(#m32a-ahc)"/></g>
               <text x="650" y="82" text-anchor="middle" fill="#f87171" font-family="Inter,sans-serif" font-size="12.5" font-weight="600">nêo</text>
               <text x="650" y="182" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="12.5" font-weight="600">sim</text>
-              <rect x="742" y="38" width="228" height="50" rx="10" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="856" y="60" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13">erro de dimensionamento</text><text x="856" y="78" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12">correçêo: medir agora</text>
-              <rect x="742" y="170" width="228" height="50" rx="10" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="856" y="192" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13">erro de confiança</text><text x="856" y="210" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12">correçêo: entregar algo menor</text>
+              <rect x="742" y="38" width="228" height="50" rx="10" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="856" y="60" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13">erro de dimensionamento</text><text x="856" y="78" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12">correçêo: medir agora</text>
+              <rect x="742" y="170" width="228" height="50" rx="10" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="856" y="192" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13">erro de confiança</text><text x="856" y="210" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12">correçêo: entregar algo menor</text>
             </svg>
             <p class="text-xs text-neutral-500 mt-2 text-center">Olhe a pergunta do meio: ela separa as duas únicas causas possíveis. Cada caminho tem uma correçêo diferente — e nenhum dos dois é "argumentar melhor".</p>
           </div>
@@ -280,10 +281,10 @@
               <defs><linearGradient id="m32b-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="m32b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="m32b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#a855f7" opacity="0.12"/></pattern><marker id="m32b-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"/></marker></defs>
               <rect x="0" y="0" width="1000" height="230" fill="url(#m32b-grid)"/>
               <g font-family="Inter,sans-serif">
-                <g class="wf-a"><rect x="24" y="80" width="180" height="70" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="114" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">5 chamadas/dia</text><text x="114" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">perdidas</text></g>
-                <g class="wf-a"><rect x="238" y="80" width="180" height="70" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="328" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">1 delas = US$ 10.000</text><text x="328" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">valor do serviço fechado</text></g>
-                <g class="wf-a"><rect x="452" y="80" width="180" height="70" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="542" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">US$ 2.000</text><text x="542" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">valor médio por chamada</text></g>
-                <g class="wf-a"><rect x="666" y="80" width="150" height="70" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="741" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">100/mês</text><text x="741" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">5 × 5 dias × 4 semanas</text></g>
+                <g class="wf-a"><rect x="24" y="80" width="180" height="70" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="114" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">5 chamadas/dia</text><text x="114" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">perdidas</text></g>
+                <g class="wf-a"><rect x="238" y="80" width="180" height="70" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="328" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">1 delas = US$ 10.000</text><text x="328" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">valor do serviço fechado</text></g>
+                <g class="wf-a"><rect x="452" y="80" width="180" height="70" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="542" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">US$ 2.000</text><text x="542" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">valor médio por chamada</text></g>
+                <g class="wf-a"><rect x="666" y="80" width="150" height="70" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="741" y="110" text-anchor="middle" fill="#bfe6ff" font-size="14" font-weight="600">100/mês</text><text x="741" y="132" text-anchor="middle" fill="#bfe6ff" font-size="12">5 × 5 dias × 4 semanas</text></g>
               </g>
               <g fill="none" stroke="#c084fc" stroke-width="1.8" opacity="0.55"><path d="M204,115 L232,115" marker-end="url(#m32b-ah)"/><path d="M418,115 L446,115" marker-end="url(#m32b-ah)"/><path d="M632,115 L660,115" marker-end="url(#m32b-ah)"/><path d="M816,115 L846,115" marker-end="url(#m32b-ah)"/></g>
               <g filter="url(#m32b-glow)"><rect x="848" y="70" width="140" height="90" rx="14" fill="#1a1230" stroke="url(#m32b-grad)" stroke-width="2"/></g>
