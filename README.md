@@ -13,7 +13,7 @@ Parte da Formação Vendas com IA.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-fundamentos/cursos/253-formacao-vendas-com-ia-3-fundamentos-de-vender-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-fundamentos/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-fundamentos/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-fundamentos/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-fundamentos/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-fundamentos/)
 <!-- /arckhe-backlink:v1 -->
